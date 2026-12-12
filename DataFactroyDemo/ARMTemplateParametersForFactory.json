@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "DataFactroyDemo"
+		},
+		"ls_Azure_SQL_Database_Conn_password": {
+			"value": ""
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://demodataadls.dfs.core.windows.net/"
+		},
+		"ls_Azure_SQL_Database_Conn_properties_typeProperties_server": {
+			"value": "demo-algo.database.windows.net"
+		},
+		"ls_Azure_SQL_Database_Conn_properties_typeProperties_database": {
+			"value": "demo_sql_db"
+		},
+		"ls_Azure_SQL_Database_Conn_properties_typeProperties_userName": {
+			"value": "dataadmin"
+		}
+	}
+}
