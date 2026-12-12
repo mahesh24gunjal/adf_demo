@@ -1,0 +1,22 @@
+{
+	"name": "DataFactroyDemo",
+	"properties": {
+		"globalParameters": {
+			"email_recepient": {
+				"type": "string",
+				"value": "maheshgunjal121@gmail.com,vivekpawar1504@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bdd1a833-386c-462a-a9a6-86b3ad8886a2",
+		"tenantId": "c95f91af-25ec-46fe-afa5-148c654c9f09"
+	}
+}
