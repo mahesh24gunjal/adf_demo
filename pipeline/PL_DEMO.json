@@ -4,6 +4,7 @@
 		"activities": [
 			{
 				"name": "Read_Customer_table",
+				"description": "reading cutomers data",
 				"type": "Lookup",
 				"dependsOn": [],
 				"policy": {
