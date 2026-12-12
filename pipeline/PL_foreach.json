@@ -79,6 +79,8 @@
 						{
 							"name": "list of success table",
 							"type": "AppendVariable",
+							"state": "Inactive",
+							"onInactiveMarkAs": "Succeeded",
 							"dependsOn": [
 								{
 									"activity": "Execute Ingestion pipeline",
@@ -99,6 +101,8 @@
 						{
 							"name": "list of failed tables",
 							"type": "AppendVariable",
+							"state": "Inactive",
+							"onInactiveMarkAs": "Succeeded",
 							"dependsOn": [
 								{
 									"activity": "Execute Ingestion pipeline",
